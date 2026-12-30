@@ -10,7 +10,7 @@ Dans une édition modulaire de **Dendro App** sous Windows, ouvre **Modules**, c
 https://github.com/Valeence/Dendro-Peripheriques
 ```
 
-Le dépôt est privé. Pour télécharger depuis GitHub, connecte [GitHub CLI](https://cli.github.com/) avec `gh auth login` sur ce PC avec un compte qui peut lire le dépôt. Dendro vérifie la signature du fichier `dendro-devices-win-x64.dmod` qui correspond exactement au lanceur installé. Les sources Git ne sont jamais exécutées lors de l’ajout.
+Le dépôt est public. Depuis Dendro App 1.21.1, le téléchargement ne demande aucun compte GitHub. Avec la 1.21.0, connecte d’abord [GitHub CLI](https://cli.github.com/) avec `gh auth login`. Dendro vérifie la signature du fichier `dendro-devices-win-x64.dmod` qui correspond exactement au lanceur installé. Les sources Git ne sont jamais exécutées lors de l’ajout.
 
 ## Développer
 
