@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.mesh binary
+*.png binary
+*.jpg binary
+*.ico binary
+*.icns binary
+*.woff2 binary
+*.ttf binary
+public/Notices.txt -whitespace
+docs/GPL-3.0.txt -whitespace

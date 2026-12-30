@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "devices",
+  "repository": "Valeence/Dendro-Peripheriques",
+  "version": "1.0.0",
+  "engine": "win32",
+  "fr": {
+    "title": "Périphériques",
+    "tag": "Souris, casque et clavier",
+    "body": "Règle la PRO X3 et le casque A50 X, organise tes profils et accède à IO Center pour ton clavier."
+  },
+  "en": {
+    "title": "Devices",
+    "tag": "Mouse, headset and keyboard",
+    "body": "Tune the PRO X3 and A50 X, manage profiles and access IO Center for your keyboard."
+  },
+  "tray": [
+    "devices",
+    "workshop",
+    "stop-actions"
+  ]
+}
